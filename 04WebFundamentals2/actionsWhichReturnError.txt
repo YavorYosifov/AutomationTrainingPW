@@ -1,0 +1,11 @@
+Find one action in the portal that returns a 4xx and one that
+could return a 5xx. Write how you triggered each
+
+An error which returns 4xx:
+1. Try to log in with Invalid password.
+
+Request URL: http://localhost:3001/api/v1/auth/login
+Request method: POST
+Status code: 401  Unauthorized
+
+
