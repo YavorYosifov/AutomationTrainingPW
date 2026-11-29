@@ -1,0 +1,32 @@
+Write a short "network map" of the New Request flow: for every step,
+the API calls made and their status codes
+
+1. Automatic polling - Keep wizzard active:
+Request URL: http://localhost:3001/api/v1/testing-flags/active
+Request method: GET
+Status code: 200 OK
+
+2. [Find on the Map] - External
+Request URL: https://nominatim.openstreetmap.org/reverse?format=json&lat=42.687030396679646&lon=23.31676483154297&addressdetails=1&accept-language=en
+Request method: GET
+Status code: 200 OK
+
+3.[Get Address from the Map] - External
+Request URL: https://nominatim.openstreetmap.org/reverse?format=json&lat=42.6977&lon=23.3219&addressdetails=1&accept-language=en
+Request method: GET
+Status code: 200 OK
+
+4.[Submit/Create New Request]
+Request URL: http://localhost:3001/api/v1/requests
+Request method: POST
+Status code: 201 Created
+
+5.Show the data of the created request and the creator
+Request URL: http://localhost:3001/api/v1/auth/me
+Request method: GET
+Status code: 200 OK
+
+6.Returns the List of the existing request orderd by default with the newest on the top.
+Request URL: http://localhost:3001/api/v1/requests?page=1&size=10&sort=id%3Adesc
+Request method: GET
+Status code: 200 OK
