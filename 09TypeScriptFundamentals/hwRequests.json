@@ -1,0 +1,13 @@
+[
+{ "id": 1, "title": "online banking", "category": "Online Banking", "priority": 3, "status": "Submitted", "hoursOpen": 5 },
+{"id": 2, "title": "bank card", "category": "Bank Cards", "priority": 2, "status": "In Review", "hoursOpen": 10 },
+{"id": 3, "title": "cash transfer", "category": "Cash Transfers", "priority": 1, "status": "Waiting for Info", "hoursOpen": 15 },
+{"id": 4, "title": "mobile banking", "category": "Mobile Banking", "priority": 5, "status": "Resolved", "hoursOpen": 20 },
+{"id": 5, "title": "account movements", "category": "Account Movements", "priority": 4, "status": "Closed", "hoursOpen": 25 },
+{"id": 6, "title": "POS terminals", "category": "POS Terminals", "priority": 3, "status": "Submitted", "hoursOpen": 30 },
+{"id": 7, "title": "A problem with the other services", "category": "Other", "priority": 2, "status": "In Review", "hoursOpen": 35 },
+{"id": 8, "title": "broken website",  "priority": 2, "status": "Submitted", "hoursOpen": 40 },
+{"id": 9, "title": "incorrect payment", "category": "Cash Transfers", "priority": 6, "status": "In Review", "hoursOpen": 45 },
+{"id": 10, "title": "duplicate test record", "category": "Other", "priority": 3, "status": "Cancelled", "hoursOpen": 50 },
+{"id": 11, "title": "test record", "category": "Car Engine", "priority": 3, "status": "Submitted", "hoursOpen": 55 }
+]
