@@ -1,0 +1,32 @@
+[
+  {
+    "category": "Lighting",
+    "requestCount": 2,
+    "averageHoursOpen": 18
+  },
+  {
+    "category": "Roads",
+    "requestCount": 2,
+    "averageHoursOpen": 6
+  },
+  {
+    "category": "Waste",
+    "requestCount": 2,
+    "averageHoursOpen": 43.5
+  },
+  {
+    "category": "Parks",
+    "requestCount": 3,
+    "averageHoursOpen": 70
+  },
+  {
+    "category": "Water",
+    "requestCount": 2,
+    "averageHoursOpen": 21
+  },
+  {
+    "category": "Noise",
+    "requestCount": 1,
+    "averageHoursOpen": 80
+  }
+]
